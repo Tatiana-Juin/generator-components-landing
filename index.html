@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <title>GeneratorComponents</title>
+</head>
+<body>
+     <!-- HEADER -->
+    <header>
+        <div class="container header-content">
+            <a href="#" class="logo text-gradient">
+                <i data-lucide="layout-template"></i>
+                GeneratorComponents
+            </a>
+            <nav>
+                <a href="#fonctionnalites">Fonctionnalités</a>
+                <a href="#etapes">Comment ça marche ? </a>
+                
+                <a href="https://generator-components.vercel.app/" class="btn btn-primary nav-cta">Lancer l'app</a>
+            </nav>
+            <button class="mobile-menu-btn"><i data-lucide="menu"></i></button>
+        </div>
+    </header>
+    <main>
+        <!-- SECTION HERO  -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Concevez vos interfaces <span class="text-gradient">sans coder</span></h1>
+                <p>Un constructeur visuel puissant pour créer des composants (Cartes, Formulaires) et exporter instantanément un code HTML, CSS.</p>
+                <div class="hero-buttons">
+                    <a href="https://generator-components.vercel.app/" class="btn btn-primary">
+                        Commencer gratuitement
+                        <i class="btn-icon-right" data-lucide="arrow-right"></i>
+                    </a>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- FONCTIONNALITE -->
+        <section id="fonctionnalites" class="features">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <h2>Conçu pour les développeurs</h2>
+                    <p>Tout ce dont vous avez besoin pour accélérer la création des composants(card, formulaire)  de votre site web.</p>
+                </div>
+
+                <div class="features-grid">
+                    <!-- Carte 1 -->
+                    <div class="feature-card fade-in">
+                        <div class="feature-icon">
+                            <i data-lucide="mouse-pointer-click"></i>
+                        </div>
+                        <h3>Interface Visuelle</h3>
+                        <p>Assemblez vos composants que vous avez selectionnez  en sélectionnant des blocs (images, textes, boutons) de manière intuitive.</p>
+                    </div>
+                    
+                    <!-- Carte 2 -->
+                    <div class="feature-card fade-in">
+                        <div class="feature-icon">
+                            <i data-lucide="code-2"></i>
+                        </div>
+                        <h3>Code Pur</h3>
+                        <p>Aucun framework CSS imposé. Obtenez du code HTML et CSS.</p>
+                    </div>
+
+                    
+                    <!-- Carte 3 -->
+                    <div class="feature-card fade-in">
+                        <div class="feature-icon">
+                            <i data-lucide="zap"></i>
+                        </div>
+                        <h3>Prévisualisation Live</h3>
+                        <p>Voyez le résultat final de votre composant s'actualiser en temps réel pendant que vous le construisez.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+         <!-- NOUVELLE SECTION : ÉTAPES / COMMENT ÇA MARCHE -->
+    <section id="etapes" class="steps-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>3 étapes pour créer votre composant</h2>
+                <p>La génération de code n'a jamais été aussi simple et rapide.</p>
+            </div>
+
+            <div class="steps-grid">
+                <!-- Étape 1 -->
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3 class="step-title">Sélectionnez un modèle</h3>
+                    <p class="step-desc">Commencez par choisir une base (Carte, Formulaire, etc.) dans le panneau de gauche pour initialiser la structure.</p>
+                </div>
+
+                <!-- Étape 2 -->
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3 class="step-title">Ajoutez vos blocs</h3>
+                    <p class="step-desc">Personnalisez votre composant en ajoutant ou réorganisant des images, des titres, des textes et des boutons par exemple</p>
+                </div>
+
+                <!-- Étape 3 -->
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3 class="step-title">Générez et copiez</h3>
+                    <p class="step-desc">Cliquez sur "Générer le code" et copiez instantanément le résultat (HTML/CSS) dans votre IDE.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- CALL TO ACTION  -->
+        <section class="cta">
+            <div class="container fade-in">
+                <h2>Prêt à gagner du temps ?</h2>
+                <p>Ouvrez l'application web et commencez à générer vos composants instantanément.</p>
+                <a href="https://generator-components.vercel.app/" class="btn btn-secondary">
+                    Lancer GeneratorComponents
+                </a>
+            </div>
+        </section>
+    </main>
+    
+    <!-- FOOTER  -->
+      <footer>
+        <div class="container">
+            <div class="footer-brand">
+                <i class="footer-brand-icon" data-lucide="layout-template"></i>
+                <span class="footer-brand-name">GeneratorComponents</span>
+            </div>
+            <p>&copy; 2026 GeneratorComponents. Tous droits réservés.</p>
+        </div>
+    </footer>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
